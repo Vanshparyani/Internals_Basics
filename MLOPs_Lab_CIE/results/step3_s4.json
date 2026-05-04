@@ -1,0 +1,16 @@
+{
+  "health_endpoint": "/health",
+  "predict_endpoint": "/infer",
+  "port": 9000,
+  "health_response": {
+    "status": "operational",
+    "service": "BallotCast API"
+  },
+  "test_input": {
+    "constituency_population": 300034,
+    "candidates_count": 8,
+    "literacy_rate": 77.6,
+    "is_urban": 1
+  },
+  "prediction": 59.5391
+}

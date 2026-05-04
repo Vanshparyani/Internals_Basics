@@ -1,0 +1,12 @@
+{
+  "image_name": "ballotcast-predictor",
+  "image_tag": "v1",
+  "base_image": "python:3.12-slim",
+  "test_input": {
+    "constituency_population": 300034.0,
+    "candidates_count": 8.0,
+    "literacy_rate": 77.6,
+    "is_urban": 1
+  },
+  "prediction": 59.5391
+}

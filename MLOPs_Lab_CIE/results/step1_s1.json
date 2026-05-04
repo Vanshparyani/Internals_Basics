@@ -1,0 +1,18 @@
+{
+  "experiment_name": "ballotcast-voter-turnout-pct",
+  "models": [
+    {
+      "name": "Lasso",
+      "mae": 5.2259,
+      "rmse": 5.6074
+    },
+    {
+      "name": "GradientBoosting",
+      "mae": 9.3923,
+      "rmse": 12.0835
+    }
+  ],
+  "best_model": "Lasso",
+  "best_metric_name": "rmse",
+  "best_metric_value": 5.6074
+}
